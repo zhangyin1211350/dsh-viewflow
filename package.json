@@ -1,8 +1,8 @@
 {
   "name": "dsh-viewflow",
-  "version": "1.48.3",
+  "version": "1.48.4",
   "description": "Viewflow: visual DSH workflow blueprint with live token/cost accounting, task and model editing, reusable templates and automation schedules.",
-  "license": "MIT",
+  "license": "AGPL-3.0-only",
   "author": "zhangyin1211350",
   "repository": {
     "type": "git",
@@ -30,6 +30,7 @@
     "locale/*.json",
     "icon.svg",
     "LICENSE",
+    "LICENSING.md",
     "README.md"
   ],
   "dsh": {
