@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Viewflow",
+    "description": "Interactive workflow blueprint for DSH. Every Agent card shows task, model, progress, subtree Token usage and estimated cost in CNY in the top-right corner; parent cards sum their own and all descendants' usage. Edit task/model/goals/requirements directly from each card; pause/continue/restart, create children, delete subtrees, set child quotas and drag blueprint input/output wires. Pick or create a DSH workspace (register an existing directory or create a new one), save the current Agent tree as a reusable blueprint template, run built-in templates, and schedule one-off or recurring template runs through the DSH automation scheduler. Existing automation tasks can be edited (frequency and goal) without deleting them. Costs convert models.dev USD rates to CNY using a cached USD/CNY reference rate and DeepSeek weekday peak pricing. Viewflow stores notes, templates, schedule links and a 6h pricing/FX cache under $DSH_HOME/viewflow. It reads existing session logs, makes no extra model calls, and an Agent tool can only access its own Agent tree."
+  }
+}
