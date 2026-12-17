@@ -1,0 +1,5 @@
+# Viewflow: Host tool/route + client bundle. The package's ./client export
+# is discovered through dsh.client in package.json.
+- insert:
+    - id: dsh-viewflow
+      name: dsh-viewflow
